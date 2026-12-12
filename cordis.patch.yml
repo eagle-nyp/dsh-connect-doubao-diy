@@ -1,0 +1,4 @@
+# Only one Doubao provider should be enabled per profile.
+- insert:
+    - id: dsh-connect-doubao-diy
+      name: dsh-connect-doubao-diy

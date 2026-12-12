@@ -1,0 +1,11 @@
+node_modules/
+.vite/
+coverage/
+*.tgz
+*.log
+.env*
+*.local
+.DS_Store
+*.dpapi
+*.pem
+*.key
