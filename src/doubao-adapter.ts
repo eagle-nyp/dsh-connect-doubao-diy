@@ -84,6 +84,11 @@ const NO_COST = { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 } as const
  */
 const REQUEST_IMAGE_BUDGETS = {
   maxRequestImageBytes: 20 * 1024 * 1024,
+  // We construct a resolved profile directly, bypassing DSH's config defaults.
+  maxRequestImages: 50,
+  imageOffloadCountQuantum: 10,
+  requestImageBudgetCount: 20,
+  maxImageBytes: 1024 * 1024,
   requestImagePixelBudget: 2048 * 2048,
   requestImageMaxBytes: 1024 * 1024,
 } as const
